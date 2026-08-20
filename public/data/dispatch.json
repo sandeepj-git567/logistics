@@ -1,0 +1,86 @@
+{
+  "source": "dispatch",
+  "generatedAt": "2026-06-17T03:30:00.000Z",
+  "trips": [
+    {
+      "tripId": "TRIP-1001",
+      "vehicleId": "KA01AB1234",
+      "orderRef": "ORD-77001",
+      "driver": { "name": "Ravi Kumar", "phone": "+91 90000 11001" },
+      "route": { "from": "Bengaluru", "to": "Chennai" },
+      "status": "in_transit",
+      "etaIso": "2026-06-17T05:00:00Z",
+      "consignment": { "description": "Auto parts", "weightKg": 12400 }
+    },
+    {
+      "tripId": "TRIP-1002",
+      "vehicleId": "KA02CD5678",
+      "orderRef": "ORD-77002",
+      "driver": { "name": "Suresh Babu", "phone": "+91 90000 11002" },
+      "route": { "from": "Bengaluru", "to": "Hyderabad" },
+      "status": "in_transit",
+      "etaIso": "2026-06-17T04:30:00Z",
+      "consignment": { "description": "FMCG cartons", "weightKg": 9800 }
+    },
+    {
+      "tripId": "TRIP-1003",
+      "vehicleId": "KA03EF9012",
+      "orderRef": "ORD-77003",
+      "driver": { "name": "Anil Naik", "phone": "+91 90000 11003" },
+      "route": { "from": "Pune", "to": "Mumbai" },
+      "status": "at_drop",
+      "etaIso": "2026-06-17T03:50:00Z",
+      "consignment": { "description": "Steel coils", "weightKg": 21000 }
+    },
+    {
+      "tripId": "TRIP-1004",
+      "vehicleId": "KA04GH3456",
+      "orderRef": "ORD-77004",
+      "driver": { "name": "Manjunath R", "phone": "+91 90000 11004" },
+      "route": { "from": "Bengaluru", "to": "Kochi" },
+      "status": "on_hold",
+      "etaIso": "2026-06-17T05:30:00Z",
+      "consignment": { "description": "Pharma (cold chain)", "weightKg": 4200 }
+    },
+    {
+      "tripId": "TRIP-1005",
+      "vehicleId": "KA05IJ7890",
+      "orderRef": "ORD-77005",
+      "driver": { "name": "Lakshmi Devi", "phone": "+91 90000 11005" },
+      "route": { "from": "Chennai", "to": "Bengaluru" },
+      "status": "in_transit",
+      "etaIso": "2026-06-17T03:30:00Z",
+      "consignment": { "description": "Textiles", "weightKg": 6100 }
+    },
+    {
+      "tripId": "TRIP-1006",
+      "vehicleId": "KA06KL1234",
+      "orderRef": "ORD-77006",
+      "driver": { "name": "Imran Shaikh", "phone": "+91 90000 11006" },
+      "route": { "from": "Bengaluru", "to": "Mangaluru" },
+      "status": "cancelled",
+      "etaIso": "2026-06-17T04:30:00Z",
+      "consignment": { "description": "Tiles", "weightKg": 17500 }
+    },
+    {
+      "tripId": "TRIP-1007",
+      "vehicleId": "KA07MN5678",
+      "orderRef": "ORD-77007",
+      "driver": { "name": "Deepa Rao", "phone": "+91 90000 11007" },
+      "route": { "from": "Hosur", "to": "Bengaluru" },
+      "status": "loaded",
+      "etaIso": "2026-06-17T03:00:00Z",
+      "consignment": null
+    },
+    {
+      "tripId": "TRIP-1008",
+      "vehicleId": "KA08OP9012",
+      "orderRef": "ORD-77008",
+      "driver": { "name": "Vikram Singh", "phone": "+91 90000 11008" },
+      "route": { "from": "Bengaluru", "to": "Salem" },
+      "status": "started",
+      "etaIso": "2026-06-17T05:45:00Z",
+      "consignment": { "description": "Packaged water", "weightKg": 15000 }
+    }
+  ]
+}

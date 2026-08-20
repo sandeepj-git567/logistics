@@ -1,0 +1,30 @@
+{
+  "name": "lobb-ops-fleet-board",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lobb Ops — Live Fleet Board. Take-home starter. A statically-hosted Vue console that reconciles three independent feeds (dispatch, telematics, customer ETA) into one view of the active fleet.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "echo \"(wire up your own linter if you like — not required)\" && exit 0"
+  },
+  "dependencies": {
+    "pinia": "^2.2.2",
+    "vue": "^3.5.13",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8",
+    "vue-tsc": "^2.1.10"
+  }
+}

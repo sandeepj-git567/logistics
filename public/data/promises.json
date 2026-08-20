@@ -1,0 +1,77 @@
+{
+  "source": "customer-eta",
+  "note": "Promised delivery windows from the customer/partner side. Keyed by order. A single order can have several revisions as the window is renegotiated; the highest revision is current.",
+  "promises": [
+    {
+      "order": "ORD-77001",
+      "revision": 1,
+      "state": "OUT_FOR_DELIVERY",
+      "windowStart": "2026-06-17T07:00:00+05:30",
+      "windowEnd": "2026-06-17T08:00:00+05:30"
+    },
+    {
+      "order": "ORD-77001",
+      "revision": 2,
+      "state": "OUT_FOR_DELIVERY",
+      "windowStart": "2026-06-17T09:30:00+05:30",
+      "windowEnd": "2026-06-17T10:30:00+05:30"
+    },
+    {
+      "order": "ORD-77002",
+      "revision": 1,
+      "state": "OUT_FOR_DELIVERY",
+      "windowStart": "2026-06-17T09:15:00+05:30",
+      "windowEnd": "2026-06-17T10:15:00+05:30"
+    },
+    {
+      "order": "ORD-77003",
+      "revision": 1,
+      "state": "OUT_FOR_DELIVERY",
+      "windowStart": "2026-06-17T08:30:00+05:30",
+      "windowEnd": "2026-06-17T09:30:00+05:30"
+    },
+    {
+      "order": "ORD-77004",
+      "revision": 1,
+      "state": "SCHEDULED",
+      "windowStart": "2026-06-17T10:00:00+05:30",
+      "windowEnd": "2026-06-17T11:00:00+05:30"
+    },
+    {
+      "order": "ORD-77005",
+      "revision": 1,
+      "state": "OUT_FOR_DELIVERY",
+      "windowStart": "2026-06-17T08:00:00+05:30",
+      "windowEnd": "2026-06-17T09:00:00+05:30"
+    },
+    {
+      "order": "ORD-77005",
+      "revision": 2,
+      "state": "DELIVERED",
+      "deliveredAt": "2026-06-17T08:45:00+05:30",
+      "windowStart": "2026-06-17T08:00:00+05:30",
+      "windowEnd": "2026-06-17T09:00:00+05:30"
+    },
+    {
+      "order": "ORD-77006",
+      "revision": 1,
+      "state": "OUT_FOR_DELIVERY",
+      "windowStart": "2026-06-17T09:00:00+05:30",
+      "windowEnd": "2026-06-17T10:00:00+05:30"
+    },
+    {
+      "order": "ORD-77007",
+      "revision": 1,
+      "state": "OUT_FOR_DELIVERY",
+      "windowStart": "2026-06-17T07:30:00+05:30",
+      "windowEnd": "2026-06-17T08:30:00+05:30"
+    },
+    {
+      "order": "ORD-77008",
+      "revision": 1,
+      "state": "SCHEDULED",
+      "windowStart": "2026-06-17T10:30:00+05:30",
+      "windowEnd": "2026-06-17T11:30:00+05:30"
+    }
+  ]
+}
